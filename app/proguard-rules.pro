@@ -1,0 +1,4 @@
+-keepattributes SourceFile,LineNumberTable
+-keep class com.visioncore.app.data.ai.** { *; }
+-keep class com.visioncore.app.data.model.** { *; }
+-dontwarn kotlinx.serialization.**
