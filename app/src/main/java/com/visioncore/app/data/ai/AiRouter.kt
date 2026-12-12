@@ -142,7 +142,11 @@ class AiRouter(
         history: List<ChatMessage>,
         userPrompt: String
     ): Request {
-        val safeModel = model.replace(Regex("[^A-Za-z0-9._-]"), "")
+        val safeModel = when {
+    model.contains("pro", ignoreCase = true) -> "gemini-3.8-flash"
+    model.contains("2.5") -> "gemini-3.6-flash"
+    else -> "gemini-3.5-flash-lite"
+        }
         val contents = buildJsonArray {
             history.takeLast(14).forEach { msg ->
                 add(buildJsonObject {
