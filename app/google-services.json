@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "820876939498",
+    "project_id": "vision-core-20dd2",
+    "storage_bucket": "vision-core-20dd2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:820876939498:android:60d4a1121066ff59e1c793",
+        "android_client_info": {
+          "package_name": "com.visioncore.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "820876939498-p4nmf64ima9u2p9p9b4hunrhli8crcfl.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.visioncore.app",
+            "certificate_hash": "424f33a13ba8f9a25999dc8ac1a8edd746129450"
+          }
+        },
+        {
+          "client_id": "820876939498-fcri9adid51f3ca4akgcj26mjvih6cfk.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCiN7y6cCLAqU07SMoymzUDJJ6is_dU4Rk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "820876939498-fcri9adid51f3ca4akgcj26mjvih6cfk.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
